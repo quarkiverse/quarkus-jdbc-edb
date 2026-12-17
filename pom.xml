@@ -56,7 +56,7 @@
             release on every commit.
         -->
         <quarkus.version>3.40.0</quarkus.version>
-        <edb-jdbc.version>42.7.3.5</edb-jdbc.version>
+        <edb-jdbc.version>42.7.15.1</edb-jdbc.version>
     </properties>
 
     <dependencyManagement>
